@@ -1,5 +1,7 @@
 Car hacking has emerged as a critical concern in the era of connected vehicles. As modern cars become more sophisticated, integrating advanced technologies like infotainment systems, autonomous driving capabilities, and extensive connectivity features, they also become more vulnerable to cyber threats. This guide aims to offer an in-depth examination of car hacking from a cybersecurity standpoint, covering essential concepts like hardware, software components and protocols as well as attack surfaces, vulnerability tools for penetration testing, protection strategies and references across platforms.
 
+![tenor](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/7af0a0bb-36ab-44fd-a9ca-b58d39b2b1f7)
+
 # **Overview of Modern Vehicle Technology**
 
 Modern vehicles are equipped with many electronic components and systems interconnected through internal networks. These systems include:
