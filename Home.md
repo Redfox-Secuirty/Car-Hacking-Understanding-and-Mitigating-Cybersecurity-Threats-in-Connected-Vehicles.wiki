@@ -40,6 +40,7 @@ o **History:** Developed by Bosch in 1985, CAN was designed to replace point-to-
 o **Functionality:** CAN is a message-based protocol that multiplexes electrical wiring, reducing copper usage. Devices transmit data in frames, with the highest-priority device continuing transmission while others back off.
 
 o **Applications:** Widely used in automotive systems (engines, powertrains, chassis, battery management) and industrial communications.
+
 o **Advantages:** Reliable, affordable, and widely adopted.
 
 **FlexRay:**
