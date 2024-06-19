@@ -177,6 +177,8 @@ Hackers employ a range of tools and methods to detect and exploit weaknesses in 
 • **CAN Bus Analyzers:** Devices like CANtact or USB2CAN are used to monitor and inject messages into the CAN bus.
 • **Software-defined Radio (SDR):** Tools like HackRF or [RTL-SDR](https://www.rtl-sdr.com/) to intercept and manipulate wireless communications.
 
+![trend_replay_attack-700x476](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/ca298335-f613-4a80-a59e-c1344e9a8333)
+
 • **Reverse Engineering Tools:** Software like IDA Pro or Ghidra for analyzing and modifying ECU firmware.
 
 ![image](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/12280c32-5641-47aa-888f-738a279f57df)
@@ -206,6 +208,8 @@ As vehicles continue to evolve with advanced technologies like autonomous drivin
 > * **Enhanced Cybersecurity Regulations:** Governments and regulatory bodies are expected to introduce stricter cybersecurity standards for vehicles.
 > * **AI and Machine Learning:** Machine learning technology enables real-time detection and response to cyber-attacks.
 > * **Collaboration and Information Sharing:** Increased collaboration among automotive manufacturers, cybersecurity experts, and regulatory bodies to share information and best practices.
+
+![e4bca880-b86e-11e4-a94e-55869ab23a46_volvosafety 2  1](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/ccceb628-1652-4b30-9eb9-92c5c2860084)
 
 ### **TL;DR**
 As the automotive industry continues to innovate and integrate more connected features, the importance of robust cybersecurity measures cannot be overstated. By fully grasping potential threats and developing effective mitigation strategies, manufacturers and consumers can enhance the safety and reliability of connected vehicles. Vigilance, continuous updates, and collaboration among stakeholders will be key to safeguarding our transportation systems in the digital age.
