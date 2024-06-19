@@ -44,20 +44,24 @@ o **Applications:** Widely used in automotive systems (engines, powertrains, cha
 o **Advantages:** Reliable, affordable, and widely adopted.
 
 **FlexRay:**
+
 o **Purpose:** FlexRay is a deterministic, fault-tolerant, and high-speed protocol.
 o **Usage:** Primarily employed in safety-critical applications.
 
 **Local Interconnect Network (LIN):**
+
 o **Role:** LIN serves as a low-level communication system, connecting sensors and controllers within the vehicle body.
 o **Comparison:** It’s simpler and less expensive than CAN but lacks versatility.
 
 **Wireless Protocols:**
+
 o Just like how your phone connects to Wi-Fi or Bluetooth, cars also use wireless protocols to communicate externally.
 o These protocols enable features like hands-free calling, streaming music, and other external interactions.
 
 ![image](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/de9534b1-4cb9-491c-a70e-14d6b491dbf0)
 
 ## **Attack Surfaces in Vehicle Systems**
+
 The attack surface of a vehicle refers to all possible points where an attacker could try to enter or extract data. Key attack surfaces include:
 
 > * **Remote Access Points:** These are areas of vulnerability that can be exploited from a distance.
@@ -67,10 +71,12 @@ b. **Wi-Fi and Bluetooth Interfaces:** These interfaces can be targeted to gain 
 ![image](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/86d17f80-3baf-43f3-b6e1-52189c232ffc)
 
 > * **Physical Access Points: These are entry points that require physical interaction with the vehicle.**
+
 a. **OBD-II Port:** Provides direct access to the vehicle's internal networks, making it a prime target for attackers.
 b. **USB Ports:** Attackers can introduce malware into the vehicle's systems through USB ports.
 
-> * **C. Internal Networks: These are the vehicle's internal communication systems that can be targeted for unauthorized access.**
+> * **Internal Networks: These are the vehicle's internal communication systems that can be targeted for unauthorized access.**
+
 a. CAN Bus: The primary communication network within the vehicle, susceptible to attacks such as message injection and eavesdropping.
 b. ECUs: Electronic Control Units can be manipulated or reprogrammed through vulnerabilities in their firmware, providing attackers with control over various vehicle functions.
 
