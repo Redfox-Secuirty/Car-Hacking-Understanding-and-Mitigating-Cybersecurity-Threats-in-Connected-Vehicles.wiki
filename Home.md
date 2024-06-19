@@ -81,9 +81,9 @@ b. **USB Ports:** Attackers can introduce malware into the vehicle's systems thr
 
 > * **Internal Networks: These are the vehicle's internal communication systems that can be targeted for unauthorized access.**
 
-a. CAN Bus: The primary communication network within the vehicle, susceptible to attacks such as message injection and eavesdropping.
+a. **CAN Bus:** The primary communication network within the vehicle, susceptible to attacks such as message injection and eavesdropping.
 
-b. ECUs: Electronic Control Units can be manipulated or reprogrammed through vulnerabilities in their firmware, providing attackers with control over various vehicle functions.
+b. **ECUs:** Electronic Control Units can be manipulated or reprogrammed through vulnerabilities in their firmware, providing attackers with control over various vehicle functions.
 
 ## **Attacking Process in Car Hacking**
 
