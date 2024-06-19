@@ -32,9 +32,13 @@ Modern vehicles are equipped with many electronic components and systems interco
 ![image](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/8494cc37-5d72-4dc7-8641-422a2e88c39c)
 
 ### **Protocols**
+
 **CAN (Controller Area Network) Bus:**
+
 o **History:** Developed by Bosch in 1985, CAN was designed to replace point-to-point wiring systems in cars. It allows microcontrollers and devices to communicate without a host computer.
+
 o **Functionality:** CAN is a message-based protocol that multiplexes electrical wiring, reducing copper usage. Devices transmit data in frames, with the highest-priority device continuing transmission while others back off.
+
 o **Applications:** Widely used in automotive systems (engines, powertrains, chassis, battery management) and industrial communications.
 o **Advantages:** Reliable, affordable, and widely adopted.
 
@@ -54,6 +58,7 @@ o These protocols enable features like hands-free calling, streaming music, and 
 
 ## **Attack Surfaces in Vehicle Systems**
 The attack surface of a vehicle refers to all possible points where an attacker could try to enter or extract data. Key attack surfaces include:
+
 > * **Remote Access Points:** These are areas of vulnerability that can be exploited from a distance.
 a. **Telematics and Cellular Systems:** Vulnerable to attacks via cellular networks, allowing attackers to remotely access the vehicle's systems.
 b. **Wi-Fi and Bluetooth Interfaces:** These interfaces can be targeted to gain access to features like infotainment and control systems.
