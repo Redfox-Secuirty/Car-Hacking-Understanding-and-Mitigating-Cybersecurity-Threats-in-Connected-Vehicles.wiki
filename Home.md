@@ -1,7 +1,5 @@
 Car hacking has emerged as a critical concern in the era of connected vehicles. As modern cars become more sophisticated, integrating advanced technologies like infotainment systems, autonomous driving capabilities, and extensive connectivity features, they also become more vulnerable to cyber threats. This guide aims to offer an in-depth examination of car hacking from a cybersecurity standpoint, covering essential concepts like hardware, software components and protocols as well as attack surfaces, vulnerability tools for penetration testing, protection strategies and references across platforms.
 
-![](https://teams.microsoft.com/l/message/19:49639b85-5f2c-4dd8-baaa-952c0958db27_7d23bf9e-f44a-4f9a-a119-0ea436250155@unq.gbl.spaces/1717993077964?context=%7B%22contextType%22%3A%22chat%22%7D)
-
 # **Overview of Modern Vehicle Technology**
 
 Modern vehicles are equipped with many electronic components and systems interconnected through internal networks. These systems include:
@@ -70,6 +68,7 @@ The attack surface of a vehicle refers to all possible points where an attacker 
 > * **Remote Access Points:** These are areas of vulnerability that can be exploited from a distance.
 
 a. **Telematics and Cellular Systems:** Vulnerable to attacks via cellular networks, allowing attackers to remotely access the vehicle's systems.
+
 b. **Wi-Fi and Bluetooth Interfaces:** These interfaces can be targeted to gain access to features like infotainment and control systems.
 
 ![image](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/86d17f80-3baf-43f3-b6e1-52189c232ffc)
@@ -77,11 +76,13 @@ b. **Wi-Fi and Bluetooth Interfaces:** These interfaces can be targeted to gain 
 > * **Physical Access Points: These are entry points that require physical interaction with the vehicle.**
 
 a. **OBD-II Port:** Provides direct access to the vehicle's internal networks, making it a prime target for attackers.
+
 b. **USB Ports:** Attackers can introduce malware into the vehicle's systems through USB ports.
 
 > * **Internal Networks: These are the vehicle's internal communication systems that can be targeted for unauthorized access.**
 
 a. CAN Bus: The primary communication network within the vehicle, susceptible to attacks such as message injection and eavesdropping.
+
 b. ECUs: Electronic Control Units can be manipulated or reprogrammed through vulnerabilities in their firmware, providing attackers with control over various vehicle functions.
 
 ## **Attacking Process in Car Hacking**
@@ -110,23 +111,31 @@ Maintaining access, collecting data, and potentially manipulating vehicle behavi
 Vehicles are susceptible to different weaknesses that attackers might exploit to gain unauthorized access or control. Common vulnerabilities include:
 
 > * **Insecure Communication Protocols:**
+
 o Weak or outdated encryption methods used in telematics, Wi-Fi, and Bluetooth communications.
+
 o **Real Fact:** Attackers can intercept and manipulate communication between various vehicle components, such as infotainment systems and sensors, leading to unauthorized access or control over critical functions like brakes or steering.
 
 ![image](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/a908a128-e28d-4c69-b1d6-24c91c884271)
 
 > * **Software Bugs:**
+
 o Flaws in software running on ECUs or infotainment systems that can be exploited by attackers.
+
 o **Real Fact:** Weaknesses in vehicle software can permit attackers to run arbitrary codes, potentially jeopardizing the vehicle's safety and security. For example, exploiting a software bug in the engine control unit (ECU) could lead to unintended acceleration or engine shutdown while driving.
 
 > * **Lack of Authentication:**
+
 o Insufficient authentication mechanisms for accessing critical vehicle systems or performing over-the-air (OTA) updates.
+
 o **Real Fact:** Without proper authentication measures, attackers could remotely access and manipulate vehicle systems, posing serious safety risks. For instance, they could remotely unlock doors, disable security features, or even take control of the vehicle's steering and acceleration.
 
 ![image](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/2bd14863-2cb8-4462-a2e3-692126cee9b8)
 
 > * **Physical Access Points:**
+
 o Easily accessible OBD-II ports or USB interfaces that can be exploited.
+
 o **Real Fact:** Attackers can physically connect to the vehicle's onboard diagnostics (OBD-II) port or USB interfaces to upload malicious code or extract sensitive data. This could lead to unauthorized access to the vehicle's internal networks, compromising its security and safety mechanisms.
 
 ### **Common Attack Vectors in Car Hacking** 
@@ -166,8 +175,6 @@ Hackers employ a range of tools and methods to detect and exploit weaknesses in 
 • **CAN Bus Analyzers:** Devices like CANtact or USB2CAN are used to monitor and inject messages into the CAN bus.
 • **Software-defined Radio (SDR):** Tools like HackRF or [RTL-SDR](https://www.rtl-sdr.com/) to intercept and manipulate wireless communications.
 
-![](https://teams.microsoft.com/l/message/19:49639b85-5f2c-4dd8-baaa-952c0958db27_7d23bf9e-f44a-4f9a-a119-0ea436250155@unq.gbl.spaces/1717993111792?context=%7B%22contextType%22%3A%22chat%22%7D)
-
 • **Reverse Engineering Tools:** Software like IDA Pro or Ghidra for analyzing and modifying ECU firmware.
 
 ![image](https://github.com/Redfox-Secuirty/Car-Hacking-Understanding-and-Mitigating-Cybersecurity-Threats-in-Connected-Vehicles/assets/173128884/12280c32-5641-47aa-888f-738a279f57df)
@@ -197,8 +204,6 @@ As vehicles continue to evolve with advanced technologies like autonomous drivin
 > * **Enhanced Cybersecurity Regulations:** Governments and regulatory bodies are expected to introduce stricter cybersecurity standards for vehicles.
 > * **AI and Machine Learning:** Machine learning technology enables real-time detection and response to cyber-attacks.
 > * **Collaboration and Information Sharing:** Increased collaboration among automotive manufacturers, cybersecurity experts, and regulatory bodies to share information and best practices.
-
-![](https://teams.microsoft.com/l/message/19:49639b85-5f2c-4dd8-baaa-952c0958db27_7d23bf9e-f44a-4f9a-a119-0ea436250155@unq.gbl.spaces/1717993097218?context=%7B%22contextType%22%3A%22chat%22%7D)
 
 ### **TL;DR**
 As the automotive industry continues to innovate and integrate more connected features, the importance of robust cybersecurity measures cannot be overstated. By fully grasping potential threats and developing effective mitigation strategies, manufacturers and consumers can enhance the safety and reliability of connected vehicles. Vigilance, continuous updates, and collaboration among stakeholders will be key to safeguarding our transportation systems in the digital age.
